@@ -50,51 +50,7 @@ describe("OpenAPI coverage", () => {
       .filter((path) => !SUPPORTED_PATHS.includes(path as (typeof SUPPORTED_PATHS)[number]))
       .sort();
 
-    expect(uncovered).toMatchInlineSnapshot(`
-      [
-        "/animate-character",
-        "/animate-with-text",
-        "/animate-with-text-v2",
-        "/characters/animations",
-        "/characters/{character_id}/tags",
-        "/characters/{character_id}/zip",
-        "/create-1-direction-object",
-        "/create-8-direction-object",
-        "/create-character-pro",
-        "/create-character-state",
-        "/create-character-v3",
-        "/create-character-with-4-directions",
-        "/create-image-pixen",
-        "/create-isometric-tile",
-        "/create-tiles-pro",
-        "/edit-animation-v2",
-        "/edit-image",
-        "/edit-images-v2",
-        "/estimate-skeleton",
-        "/generate-8-rotations-v2",
-        "/generate-8-rotations-v3",
-        "/generate-image-v2",
-        "/generate-with-style-v2",
-        "/image-to-pixelart",
-        "/inpaint",
-        "/interpolation-v2",
-        "/isometric-tiles",
-        "/isometric-tiles/{tile_id}",
-        "/llms.txt",
-        "/objects/{object_id}/animations",
-        "/objects/{object_id}/dismiss-review",
-        "/objects/{object_id}/select-frames",
-        "/objects/{object_id}/states",
-        "/objects/{object_id}/tags",
-        "/remove-background",
-        "/resize",
-        "/tiles-pro/{tile_id}",
-        "/tilesets",
-        "/tilesets-sidescroller",
-        "/tilesets/{tileset_id}",
-        "/transfer-outfit-v2",
-      ]
-    `);
+    expect(uncovered).toMatchInlineSnapshot(`[]`);
   });
 
   it("buildGenerateUiV2Request uses only schema-defined top-level keys", () => {
